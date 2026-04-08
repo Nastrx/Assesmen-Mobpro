@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Target Nabung</string>
+    <string name="target_title">Kalkulator Nabung</string>
+    <string name="item_label">Barang Impian</string>
+    <string name="price_label">Harga Barang (Rp)</string>
+    <string name="saving_label">Nabung/Hari (Rp)</string>
+    <string name="btn_calculate">HITUNG DURASI NABUNG</string>
+    <string name="error_input">Mohon isi semua data dengan benar!</string>
+    <string name="result_title">Hasil Perhitungan</string>
+    <string name="result_desc">Untuk mendapatkan %1$s,</string>
+    <string name="result_days">Hari Lagi</string>
+    <string name="btn_share">Bagikan Target</string>
+    <string name="share_msg">Target beli %1$s dalam %2$s hari.</string>
+    <string name="toast_info">Barang impian</string>
+
+</resources>
